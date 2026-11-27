@@ -3,8 +3,19 @@ package tresenratlla;
 import java.util.Arrays;
 import java.util.Scanner;
 
-public class TresEnRatlla {
+/* Millores:
 
+M3 -> Els jugadors poden elegir el seu nom.
+M5+ -> Cada jugador pot triar el seu propi caràcter per jugar.
+M8 -> Els jugadors poden indicar la dimensió del tauler i numero de jugadors qualsevol. 
+
+Millores Extra:
+Estadístiques que mostren el jugador que ha guanyat (Sino, mostrara empat), com ha guanyat i el número total de tirades entre tots el jugadors.
+
+*/
+
+public class TresEnRatlla {
+    
     public static char[][] tauler;
 
     public enum RESULTAT {EN_JOC, GUANYADOR_F, GUANYADOR_C, GUANYADOR_DD, GUANYADOR_DA, EMPAT};
